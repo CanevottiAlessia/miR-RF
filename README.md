@@ -4,7 +4,7 @@
 [![Conda](https://img.shields.io/badge/environment-conda-green)](https://docs.conda.io/)
 
 
-This is the main GitHub repository for **miR-RF**, a machine learning tool and computational workflow for the structural evaluation and classification of human pre-microRNAs. The workflow is composed of 3 main modules: *RNAfold*, *miR_application.py* and *miR_classes.py* and implements key concepts and analytical methods described in the accompanying manuscript (*"miR-RF: a database-independent machine-learning workflow and integrative evidence framework for systematic annotation of human microRNAs"*). 
+This is the main GitHub repository for **miR-RF**, a machine learning tool and computational workflow for the structural evaluation and classification of human pre-microRNAs. The workflow is composed of 3 main modules: *RNAfold*, *miR_application.py* and *miR_classes.py* and implements key concepts and analytical methods described in the accompanying manuscript (*"An integrative evidence framework and interactive resource for annotating the human pre-miRNA repertoire"*). 
 
 ---
 
