@@ -214,5 +214,5 @@ For details, see: https://creativecommons.org/licenses/by/4.0/
 
 If you use miR-RF, please cite:
 
-Canevotti A. et al. *miR-RF: a database-independent machine-learning workflow and integrative evidence framework for systematic annotation of human microRNAs*.  
+Canevotti A. et al. *An integrative evidence framework and interactive resource for annotating the human pre-miRNA repertoire*.  
 Manuscript under peer review.
