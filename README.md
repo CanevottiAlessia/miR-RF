@@ -180,7 +180,7 @@ mirna_name      new_status
 
 ## Related resource
 
-An interactive web application for exploration and filtering of the annotations generated in the manuscript is available at: https://app-mir-rf-vfd7s8nncj3mx6anbaaxrh.streamlit.app/
+An interactive web application for exploration and filtering of the annotations generated in the manuscript is available at: http://beaconlab.it/miRF/ 
 
 ---
 
@@ -190,7 +190,7 @@ miR-RF is freely available as an open-source software package at
 https://github.com/CanevottiAlessia/miR-RF.
 
 The interactive miR-RF Annotation Browser is accessible at  
-https://app-mir-rf-vfd7s8nncj3mx6anbaaxrh.streamlit.app/  
+(http://beaconlab.it/miRF/)  
 (source code: https://github.com/CanevottiAlessia/Streamlit-miR-RF).
 
 ---
