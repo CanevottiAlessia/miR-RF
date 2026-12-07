@@ -1,5 +1,5 @@
 # miR-RF
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 [![Conda](https://img.shields.io/badge/environment-conda-green)](https://docs.conda.io/)
 
